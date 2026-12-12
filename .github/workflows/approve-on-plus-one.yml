@@ -18,6 +18,7 @@ on:
     types: [submitted]
 
 permissions:
+  contents: write      # turn on auto-merge
   pull-requests: write # submit the approval
 
 jobs:
