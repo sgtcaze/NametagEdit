@@ -5,14 +5,14 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>com.nametagedit</groupId>
     <artifactId>nametagedit</artifactId>
-    <version>5.0.0</version>
+    <version>5.1.0</version>
     <packaging>jar</packaging>
     <name>NametagEdit</name>
     <url>https://github.com/Lord-Lofi/NametagEdit_Continued</url>
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <paper.version>26.3.build.244-stable</paper.version>
-        <packetevents.version>2.14.0</packetevents.version>
+        <paper.version>[26.4.build,)</paper.version>
+        <packetevents.version>2.15.0</packetevents.version>
         <lombok.version>1.18.42</lombok.version>
     </properties>
     <dependencies>
